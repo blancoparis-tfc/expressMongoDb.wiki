@@ -18,3 +18,6 @@ Instalamos la versión de mongo db.
 ```
 sudo apt-get install -y mongodb-org
 ```
+
+
+> La información la he sacado de la siguiente URL:(https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)

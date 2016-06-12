@@ -14,3 +14,7 @@ Actualizamos los paquetes
 ```
 sudo apt-get update
 ```
+Instalamos la versión de mongo db.
+```
+sudo apt-get install -y mongodb-org
+```

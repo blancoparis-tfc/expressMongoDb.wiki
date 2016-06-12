@@ -20,5 +20,23 @@ Instalamos la versión de mongo db.
 sudo apt-get install -y --allow-unauthenticated mongodb-org
 ```
 
+Configuramos el servicio
+```
+sudo nano /etc/systemd/system/mongodb.service
+```
+
+Ponemos el siguiente contenido:
+```
+[Unit]
+Description=High-performance, schema-free document-oriented database
+After=network.target
+
+[Service]
+User=mongodb
+ExecStart=/usr/bin/mongod --quiet --config /etc/mongod.conf
+
+[Install]
+WantedBy=multi-user.target
+```
 
 > La información la he sacado de la siguiente URL:(https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)

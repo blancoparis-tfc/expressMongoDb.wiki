@@ -17,17 +17,7 @@ sudo apt-get update
 ```
 Instalamos la versión de mongo db.
 ```
-sudo apt-get install -y mongodb-org
-```
-
-Fijar la versión:
-
-```
-echo "mongodb-org hold" | sudo dpkg --set-selections
-echo "mongodb-org-server hold" | sudo dpkg --set-selections
-echo "mongodb-org-shell hold" | sudo dpkg --set-selections
-echo "mongodb-org-mongos hold" | sudo dpkg --set-selections
-echo "mongodb-org-tools hold" | sudo dpkg --set-selections
+sudo apt-get install -y --allow-unauthenticated mongodb-org
 ```
 
 

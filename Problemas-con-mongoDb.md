@@ -25,6 +25,10 @@ Esta solución la hemos aplicado en un ubuntu 15, y la documentación oficial de
 Tenemos que crear el siguiente script (/etc/init.d/disable-transparent-hugepages):
 
 ```
+sudo nano /etc/init.d/disable-transparent-hugepages
+```
+
+```
 #!/bin/sh
 ### BEGIN INIT INFO
 # Provides:          disable-transparent-hugepages

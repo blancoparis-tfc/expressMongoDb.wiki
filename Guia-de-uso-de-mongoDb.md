@@ -56,5 +56,7 @@ Este comando nos dice las colecciones creadas.
 show collections
 ```
 > Si no existe la BD, no nos muestra nada.
+
 ### ¿Como eliminar un colección?
+
 Usaremos el comando **drop**, o si solo queremos eliminar los datos **remove({})** 

@@ -66,3 +66,9 @@ Usaremos el comando **drop**, o si solo queremos eliminar los datos **remove({})
 ```
 db.dropDatabase()
 ```
+### ¿Como crear una BD?
+En este caso es facil simplemente, tenemos que crear una colección.
+
+```
+db.usuario.insert( { nombre : "David" } )
+```

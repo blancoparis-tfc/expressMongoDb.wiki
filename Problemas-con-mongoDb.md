@@ -64,6 +64,14 @@ esac
 ```
 sudo chmod 755 /etc/init.d/disable-transparent-hugepages
 ```
+### 3) Configuramos el script en el inicio de la aplicación
+
+Este comando es para debian/ubuntu:
+```
+sudo update-rc.d disable-transparent-hugepages defaults
+``` 
+> En la documentación de mongodb, explica como hacerlo con los diferentes sistemas linux.
+
 ##Referencias:
 
 En la documentación oficial nos dan la siguiente solución (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/#transparent-huge-pages-thp-settings).

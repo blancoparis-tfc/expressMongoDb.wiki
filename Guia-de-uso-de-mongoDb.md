@@ -41,3 +41,12 @@ Resultado
 local  0.000GB
 ```
 > Como podemos ver, la BD, no esta creada, esto quiere decir que conectar, no quiere decir que este creada.
+
+### ¿Como cambiar de BD? (use)
+Este comnado sirve para cambiar de BD.
+
+**use** <_bd_>
+
+```
+>use test
+```

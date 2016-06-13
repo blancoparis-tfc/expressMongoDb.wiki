@@ -81,3 +81,6 @@ En plan bonito
 ```
 db.usuario.find().pretty()
 ```
+# Referencias:
+
+Para realizar este resumen me he apollado en el siguiente articulo (http://www.mongodbspain.com/es/2014/10/15/first-steps-with-mongodb/)

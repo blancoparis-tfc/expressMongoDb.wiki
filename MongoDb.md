@@ -47,5 +47,12 @@ Vemos su status
 ```
 sudo systemctl status mongodb
 ```
+
+Commando para arrancar
+```
+sudo systemctl mongodb stop
+sudo systemctl mongodb start
+```
+
 > La información la he sacado de la siguiente URL:(https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
 > Mirar los datos (https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04)

@@ -20,7 +20,7 @@ Server has startup warnings:
 
 Esta solución la hemos aplicado en un ubuntu 15, y la documentación oficial de mongodb.
 
-### Creación del init.d
+### 1) Creación del init.d
 
 Tenemos que crear el siguiente script (/etc/init.d/disable-transparent-hugepages):
 
@@ -59,7 +59,11 @@ case $1 in
     ;;
 esac
 ```
+### 2) Ponemos los permisos
 
+```
+sudo chmod 755 /etc/init.d/disable-transparent-hugepages
+```
 ##Referencias:
 
 En la documentación oficial nos dan la siguiente solución (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/#transparent-huge-pages-thp-settings).

@@ -15,6 +15,7 @@ mongo <BD>
 ## Cerrar la shell (exit).
 
 Simplemente, tenemos que ejecutar el comando **exit**
+
 ```
 >exit
 ```
@@ -27,4 +28,14 @@ Simplemente tenemos que ejecutar el comando **db**
 Nos devuelve
 ```
 test
+```
+
+### ¿Que BD tenemos creadas?
+
+La idea es recupera todas las B.D que tenemos.
+```
+>show dbs
+```
+Resultado
+```
 ```

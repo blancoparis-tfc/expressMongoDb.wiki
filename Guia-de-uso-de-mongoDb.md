@@ -19,7 +19,7 @@ Simplemente, tenemos que ejecutar el comando **exit**
 >exit
 ```
 
-## Saber que B.D estamos conectados (db)
+## Saber a que B.D estamos conectados (db)
 Simplemente tenemos que ejecutar el comando **db**
 ```
 >db

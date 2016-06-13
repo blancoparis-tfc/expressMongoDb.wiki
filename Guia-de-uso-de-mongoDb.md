@@ -1,4 +1,6 @@
-#Arrancar la shell:
+# Operaciones básicas.
+
+##Arrancar la shell:
 
 Ejecutamos el comando mongo.
 
@@ -9,4 +11,10 @@ mongo
 Al arrancar la shel le podemos indicar la BD, a la que ir.
 ```
 mongo <BD>
+```
+## Cerrar la shell (exit).
+
+Simplemente, tenemos que ejecutar el comando **exit**
+```
+>exit
 ```

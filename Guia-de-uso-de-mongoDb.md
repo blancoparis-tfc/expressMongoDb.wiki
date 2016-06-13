@@ -72,3 +72,12 @@ En este caso es facil simplemente, tenemos que crear una colección.
 ```
 db.usuario.insert( { nombre : "David" } )
 ```
+
+### ¿Consultar los datos de una colección?
+```
+db.usuario.find()
+```
+En plan bonito
+```
+db.usuario.find().pretty()
+```

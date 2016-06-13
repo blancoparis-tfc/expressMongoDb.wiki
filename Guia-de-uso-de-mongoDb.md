@@ -50,3 +50,10 @@ Este comnado sirve para cambiar de BD.
 ```
 >use test
 ```
+### ¿Como ver las colecciones creadas?
+Este comando nos dice las colecciones creadas.
+```
+show collections
+```
+> Si no existe la BD, no nos muestra nada.
+```

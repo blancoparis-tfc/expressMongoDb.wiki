@@ -14,3 +14,7 @@ Server has startup warnings:
 2016-06-13T16:25:43.547+0200 I CONTROL  [initandlisten] 
 
 ```
+
+##Referencias:
+
+En la documentación oficial nos dan la siguiente solución (https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/#transparent-huge-pages-thp-settings).

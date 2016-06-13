@@ -50,8 +50,8 @@ sudo systemctl status mongodb
 
 Commando para arrancar
 ```
-sudo systemctl mongodb stop
-sudo systemctl mongodb start
+sudo systemctl  stop mongodb
+sudo systemctl  start mongodb
 ```
 
 > La información la he sacado de la siguiente URL:(https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)

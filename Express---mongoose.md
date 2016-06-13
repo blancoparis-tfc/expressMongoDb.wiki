@@ -8,3 +8,10 @@ Ejecutamos el siguiente comando.
 ```
 npm install body-parser
 ```
+
+## method-override
+
+Ejecutamos el siguiente comando.
+```
+npm install method-override
+```

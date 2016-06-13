@@ -1,0 +1,16 @@
+#Al iniciar la shell no sale un error **transparent_hugepage**
+
+##Error
+
+Al abrir la consola nos sale el siguiente error:
+```
+Server has startup warnings: 
+2016-06-13T16:25:43.547+0200 I CONTROL  [initandlisten] 
+2016-06-13T16:25:43.547+0200 I CONTROL  [initandlisten] ** WARNING: /sys/kernel/mm/transparent_hugepage/enabled is 'always'.
+2016-06-13T16:25:43.547+0200 I CONTROL  [initandlisten] **        We suggest setting it to 'never'
+2016-06-13T16:25:43.547+0200 I CONTROL  [initandlisten] 
+2016-06-13T16:25:43.547+0200 I CONTROL  [initandlisten] ** WARNING: /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
+2016-06-13T16:25:43.547+0200 I CONTROL  [initandlisten] **        We suggest setting it to 'never'
+2016-06-13T16:25:43.547+0200 I CONTROL  [initandlisten] 
+
+```

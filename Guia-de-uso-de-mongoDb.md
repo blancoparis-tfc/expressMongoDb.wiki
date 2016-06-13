@@ -60,3 +60,9 @@ show collections
 ### ¿Como eliminar un colección?
 
 Usaremos el comando **drop**, o si solo queremos eliminar los datos **remove({})** 
+
+### ¿Como borrar una bd?
+
+```
+db.dropDatabase()
+```
